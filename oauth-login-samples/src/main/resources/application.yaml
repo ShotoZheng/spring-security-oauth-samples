@@ -1,0 +1,9 @@
+spring:
+  security:
+    oauth2:
+      client:
+        registration:
+          github:
+            client-id: Ov23licy3K5yZk0SIjYv
+            client-secret: 8c34ccc00ed6da4861893f1f3adcc5c304f4e238
+#            redirectUri: http://localhost:8200/login/oauth2/code/github
